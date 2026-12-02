@@ -1,0 +1,25 @@
+# Sistema de Gestión Académica (Cliente Frontend + API REST)
+
+Aplicación web desarrollada en la capa de cliente utilizando **HTML5, CSS3 y JavaScript (ES Modules)** bajo el principio de separación de responsabilidades, consumiendo una API REST simulada con `json-server`.
+
+## Arquitectura del Proyecto
+
+* `db.json`: Capa de persistencia con 6 colecciones (`programas`, `aprendices`, `instructores`, `cursos`, `matriculas`, `calificaciones`).
+* `index.html`: Estructura semántica de la interfaz de usuario.
+* `srs/css/styles.css`: Hoja de estilos desacoplada y diseño responsivo.
+* `js/api.js`: Servicio dedicado exclusivamente a peticiones HTTP (`GET`, `POST`, `PATCH`, `DELETE`) mediante `fetch`.
+* `js/app.js`: Punto de entrada, carga de datos y coordinación entre módulos.
+* `js/modules/aprendices/`: Registro, consulta, actualización y eliminación de aprendices.
+* `js/modules/instructores/`: Registro, consulta, edición y eliminación de instructores.
+* `js/modules/oferta-academica/`: Visualización de programas y cursos.
+* `js/modules/matriculas/`: Registro y visualización de matrículas.
+* `js/modules/calificaciones/`: Historial y visualización de calificaciones.
+* `js/modules/navegacion/`: Pestañas accesibles para mostrar un módulo a la vez.
+
+## Instrucciones de Ejecución
+
+### 1. Levantar el Servidor de Pruebas (Backend simulado)
+Asegúrese de tener instalado Node.js y `json-server` (`npm install -g json-server`). En la raíz del proyecto, ejecute en primer plano:
+
+```bash
+json-server --watch db.json --port 3000
