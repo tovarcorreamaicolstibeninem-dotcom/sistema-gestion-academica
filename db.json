@@ -1,0 +1,110 @@
+{
+  "programas": [
+    {
+      "id": "1",
+      "nombre": "Análisis y Desarrollo de Software",
+      "nivel": "Tecnólogo",
+      "duracion": "27 meses"
+    },
+    {
+      "id": "2",
+      "nombre": "Sistemas Teleinformáticos",
+      "nivel": "Técnico",
+      "duracion": "15 meses"
+    }
+  ],
+  "aprendices": [
+    {
+      "id": "1",
+      "documento": "1075289341",
+      "nombreCompleto": "Carlos Andrés Gómez",
+      "ciudad": "Neiva",
+      "estado": "Activo"
+    },
+    {
+      "id": "2",
+      "documento": "1081402918",
+      "nombreCompleto": "Laura Sofía Méndez",
+      "ciudad": "Pitalito",
+      "estado": "Activo"
+    },
+    {
+      "id": "3",
+      "documento": "1077845120",
+      "nombreCompleto": "Julián David Rojas",
+      "ciudad": "Garzón",
+      "estado": "Inactivo"
+    },
+    {
+      "documento": "1077230880",
+      "nombreCompleto": "maicol stiben tovar correa",
+      "ciudad": "neiva",
+      "estado": "Activo",
+      "id": "89lQ9di6Q40"
+    }
+  ],
+  "instructores": [
+    {
+      "id": "1",
+      "nombre": "Carlos Cadena",
+      "especialidad": "Desarrollo Web y Bases de Datos"
+    },
+    {
+      "id": "2",
+      "nombre": "María Fernanda Ruiz",
+      "especialidad": "Arquitectura de Software"
+    }
+  ],
+  "cursos": [
+    {
+      "id": "1",
+      "programaId": "1",
+      "nombre": "Consumo de APIs REST con JavaScript",
+      "intensidadHoraria": 60
+    },
+    {
+      "id": "2",
+      "programaId": "1",
+      "nombre": "Modelado de Bases de Datos Relacionales",
+      "intensidadHoraria": 80
+    },
+    {
+      "id": "3",
+      "programaId": "2",
+      "nombre": "Fundamentos de Redes y Conectividad",
+      "intensidadHoraria": 40
+    }
+  ],
+  "matriculas": [
+    {
+      "id": "1",
+      "aprendizId": "1",
+      "cursoId": "1",
+      "fecha": "2026-11-20"
+    }
+  ],
+  "calificaciones": [
+    {
+      "id": "1",
+      "aprendizId": "1",
+      "cursoId": "1",
+      "nota": 4.5,
+      "observacion": "Excelente manejo de peticiones asíncronas."
+    },
+    {
+      "id": "2",
+      "aprendizId": "2",
+      "cursoId": "2",
+      "nota": 2.6,
+      "observacion": "Debe reforzar normalización y llaves foráneas."
+    },
+    {
+      "id": "3",
+      "aprendizId": "3",
+      "cursoId": "3",
+      "nota": 3.8,
+      "observacion": "Cumple con los laboratorios prácticos."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
