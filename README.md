@@ -23,3 +23,15 @@ Asegúrese de tener instalado Node.js y `json-server` (`npm install -g json-serv
 
 ```bash
 json-server --watch db.json --port 3000
+```
+
+### 2. Ejecutar el Cliente Web
+Con el servidor `json-server` activo en el puerto `3000`, abra el cliente web utilizando un servidor local (por ejemplo, la extensión **Live Server** en VS Code sobre `index.html`, o accediendo vía XAMPP en `http://localhost/sistema-gestion-academica/`).
+
+## Evidencia de Funcionamiento Integral
+
+> Agregue aquí las capturas de pantalla que demuestren la ejecución simultánea del cliente web en el navegador y los registros de actividad (`logs`) en la consola de `json-server` (operaciones `GET`, `POST`, `PATCH`, `DELETE` y prueba controlada de error `404`), así como la persistencia en `db.json`.
+
+<!-- Ejemplo:
+![Ejecución simultánea cliente y servidor](srs/img/evidencia-funcionamiento.png)
+-->
