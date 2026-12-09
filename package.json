@@ -1,0 +1,11 @@
+{
+  "name": "sistema-gestion-academica-api",
+  "version": "1.0.0",
+  "description": "API json-server para Sistema de Gestion Academica",
+  "scripts": {
+    "start": "json-server --watch db.json --host 0.0.0.0 --port ${PORT:-3000}"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
