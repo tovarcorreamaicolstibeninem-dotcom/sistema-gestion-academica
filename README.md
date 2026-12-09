@@ -1,6 +1,8 @@
 # Sistema de Gestión Académica (Cliente Frontend + API REST)
 
-Aplicación web desarrollada en la capa de cliente utilizando **HTML5, CSS3 y JavaScript (ES Modules)** bajo el principio de separación de responsabilidades, consumiendo una API REST simulada con `json-server`.
+Programa de gestión académica desarrollado para el **Servicio Nacional de Aprendizaje (SENA)** con **HTML5, CSS3 y JavaScript (ES Modules)**, bajo el principio de separación de responsabilidades y conectado a una API REST simulada con `json-server`.
+
+La fecha de nacimiento de los aprendices debe estar entre el **1 de enero de 2011 y la fecha actual**. El registro de instructores no establece un límite de edad.
 
 ## Arquitectura del Proyecto
 
@@ -9,10 +11,10 @@ Aplicación web desarrollada en la capa de cliente utilizando **HTML5, CSS3 y Ja
 * `srs/css/styles.css`: Hoja de estilos desacoplada y diseño responsivo.
 * `js/api.js`: Servicio dedicado exclusivamente a peticiones HTTP (`GET`, `POST`, `PATCH`, `DELETE`) mediante `fetch`.
 * `js/app.js`: Punto de entrada, carga de datos y coordinación entre módulos.
-* `js/modules/aprendices/`: Registro, consulta, actualización y eliminación de aprendices.
-* `js/modules/instructores/`: Registro, consulta, edición y eliminación de instructores.
+* `js/modules/aprendices/`: Registro y gestión de aprendices con correo, fecha de nacimiento entre 2011 y hoy; campos de texto con límite de 30 caracteres y correo con límite de 60.
+* `js/modules/instructores/`: Registro, edición y cambio de estado de instructores con correo de hasta 60 caracteres y fecha de nacimiento, sin edad mínima.
 * `js/modules/oferta-academica/`: Visualización de programas y cursos.
-* `js/modules/matriculas/`: Registro y visualización de matrículas.
+* `js/modules/matriculas/`: Registro y visualización de matrículas, con observación opcional de hasta 30 caracteres.
 * `js/modules/calificaciones/`: Historial y visualización de calificaciones.
 * `js/modules/navegacion/`: Pestañas accesibles para mostrar un módulo a la vez.
 

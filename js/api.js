@@ -79,9 +79,4 @@ export const apiService = {
     request(`/aprendices/${id}`, {
       method: 'DELETE',
     }),
-
-  deleteInstructor: (id) =>
-    request(`/instructores/${id}`, {
-      method: 'DELETE',
-    }),
 };

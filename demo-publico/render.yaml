@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: sistema-gestion-academica-demo
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health

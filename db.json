@@ -47,7 +47,8 @@
     {
       "id": "1",
       "nombre": "Carlos Cadena",
-      "especialidad": "Desarrollo Web y Bases de Datos"
+      "especialidad": "Desarrollo Web y Bases de Datos",
+      "estado": "Activo"
     },
     {
       "id": "2",

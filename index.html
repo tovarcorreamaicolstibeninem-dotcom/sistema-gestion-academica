@@ -51,15 +51,28 @@
       <form id="form-aprendiz" class="form-grid">
         <div class="form-group">
           <label for="documento">Documento</label>
-          <input type="text" id="documento" name="documento" required placeholder="Ej. 1075300123" />
+          <input type="text" id="documento" name="documento" maxlength="30" required placeholder="Ej. 1075300123" />
+          <small id="contador-documento" class="field-hint" aria-live="polite">0/30 caracteres</small>
         </div>
         <div class="form-group">
           <label for="nombreCompleto">Nombre Completo</label>
-          <input type="text" id="nombreCompleto" name="nombreCompleto" required placeholder="Ej. Ana María Torres" />
+          <input type="text" id="nombreCompleto" name="nombreCompleto" maxlength="30" required placeholder="Ej. Ana María Torres" />
+          <small id="contador-nombre-aprendiz" class="field-hint" aria-live="polite">0/30 caracteres</small>
+        </div>
+        <div class="form-group">
+          <label for="correo-aprendiz">Correo electrónico</label>
+          <input type="email" id="correo-aprendiz" name="correo" maxlength="60" required placeholder="Ej. aprendiz@correo.com" autocomplete="email" />
+          <small id="contador-correo-aprendiz" class="field-hint" aria-live="polite">0/60 caracteres</small>
+        </div>
+        <div class="form-group">
+          <label for="fecha-nacimiento-aprendiz">Fecha de nacimiento</label>
+          <input type="date" id="fecha-nacimiento-aprendiz" name="fechaNacimiento" required />
+          <small class="field-hint">Selecciona una fecha entre 2011 y hoy.</small>
         </div>
         <div class="form-group">
           <label for="ciudad">Ciudad</label>
-          <input type="text" id="ciudad" name="ciudad" required placeholder="Ej. Neiva" />
+          <input type="text" id="ciudad" name="ciudad" maxlength="30" required placeholder="Ej. Neiva" />
+          <small id="contador-ciudad" class="field-hint" aria-live="polite">0/30 caracteres</small>
         </div>
         <div class="form-group">
           <label for="estado">Estado Inicial</label>
@@ -79,6 +92,8 @@
             <tr>
               <th>Documento</th>
               <th>Nombre Completo</th>
+              <th>Correo electrónico</th>
+              <th>Fecha de nacimiento</th>
               <th>Ciudad</th>
               <th>Estado</th>
               <th>Acciones</th>
@@ -95,11 +110,30 @@
       <form id="form-instructor" class="form-grid">
         <div class="form-group">
           <label for="instructor-nombre">Nombre del instructor</label>
-          <input type="text" id="instructor-nombre" required placeholder="Ej. María Fernanda Ruiz" />
+          <input type="text" id="instructor-nombre" maxlength="30" required placeholder="Ej. María Fernanda Ruiz" />
+          <small id="contador-instructor-nombre" class="field-hint" aria-live="polite">0/30 caracteres</small>
+        </div>
+        <div class="form-group">
+          <label for="instructor-correo">Correo electrónico</label>
+          <input type="email" id="instructor-correo" maxlength="60" required placeholder="Ej. instructor@correo.com" autocomplete="email" />
+          <small id="contador-instructor-correo" class="field-hint" aria-live="polite">0/60 caracteres</small>
+        </div>
+        <div class="form-group">
+          <label for="instructor-fecha-nacimiento">Fecha de nacimiento</label>
+          <input type="date" id="instructor-fecha-nacimiento" required />
+          <small class="field-hint">Sin edad mínima.</small>
         </div>
         <div class="form-group">
           <label for="instructor-especialidad">Especialidad</label>
-          <input type="text" id="instructor-especialidad" required placeholder="Ej. Arquitectura de Software" />
+          <input type="text" id="instructor-especialidad" maxlength="30" required placeholder="Ej. Arquitectura de Software" />
+          <small id="contador-instructor-especialidad" class="field-hint" aria-live="polite">0/30 caracteres</small>
+        </div>
+        <div class="form-group">
+          <label for="instructor-estado">Estado</label>
+          <select id="instructor-estado" name="estado">
+            <option value="Activo">Activo</option>
+            <option value="Inactivo">Inactivo</option>
+          </select>
         </div>
         <div class="form-actions">
           <button id="btn-guardar-instructor" type="submit" class="btn btn-primary">Agregar instructor</button>
@@ -112,7 +146,10 @@
           <thead>
             <tr>
               <th>Nombre</th>
+              <th>Correo electrónico</th>
+              <th>Fecha de nacimiento</th>
               <th>Especialidad</th>
+              <th>Estado</th>
               <th>Acciones</th>
             </tr>
           </thead>
@@ -142,6 +179,11 @@
           <select id="select-curso" required>
             <option value="">-- Cargando cursos --</option>
           </select>
+        </div>
+        <div class="form-group">
+          <label for="matricula-observacion">Observación (opcional)</label>
+          <input type="text" id="matricula-observacion" maxlength="30" placeholder="Máximo 30 caracteres" />
+          <small id="contador-observacion-matricula" class="field-hint" aria-live="polite">0/30 caracteres</small>
         </div>
         <div class="form-actions">
           <button type="submit" class="btn btn-primary">Matricular Aprendiz</button>

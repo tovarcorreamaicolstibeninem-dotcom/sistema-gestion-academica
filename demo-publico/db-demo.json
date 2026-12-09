@@ -1,0 +1,115 @@
+{
+  "programas": [
+    {
+      "id": "programa-demo-1",
+      "nombre": "Desarrollo de Software - Demo",
+      "nivel": "Tecnólogo",
+      "duracion": "24 meses"
+    },
+    {
+      "id": "programa-demo-2",
+      "nombre": "Redes y Conectividad - Demo",
+      "nivel": "Técnico",
+      "duracion": "12 meses"
+    }
+  ],
+  "aprendices": [
+    {
+      "id": "aprendiz-demo-1",
+      "documento": "DEMO-0001",
+      "nombreCompleto": "Aprendiz Ejemplo Uno",
+      "correo": "aprendiz1@demo.test",
+      "fechaNacimiento": "2005-04-12",
+      "ciudad": "Ciudad Demo",
+      "estado": "Activo"
+    },
+    {
+      "id": "aprendiz-demo-2",
+      "documento": "DEMO-0002",
+      "nombreCompleto": "Aprendiz Ejemplo Dos",
+      "correo": "aprendiz2@demo.test",
+      "fechaNacimiento": "2007-09-25",
+      "ciudad": "Villa Ejemplo",
+      "estado": "Activo"
+    },
+    {
+      "id": "aprendiz-demo-3",
+      "documento": "DEMO-0003",
+      "nombreCompleto": "Aprendiz Ejemplo Tres",
+      "correo": "aprendiz3@demo.test",
+      "fechaNacimiento": "2003-02-08",
+      "ciudad": "Pueblo Demo",
+      "estado": "Inactivo"
+    }
+  ],
+  "instructores": [
+    {
+      "id": "instructor-demo-1",
+      "nombre": "Instructor Ejemplo Uno",
+      "correo": "instructor1@demo.test",
+      "fechaNacimiento": "1990-06-14",
+      "especialidad": "Programación de Prueba",
+      "estado": "Activo"
+    },
+    {
+      "id": "instructor-demo-2",
+      "nombre": "Instructor Ejemplo Dos",
+      "correo": "instructor2@demo.test",
+      "fechaNacimiento": "1995-11-03",
+      "especialidad": "Redes de Ejemplo",
+      "estado": "Activo"
+    }
+  ],
+  "cursos": [
+    {
+      "id": "curso-demo-1",
+      "programaId": "programa-demo-1",
+      "nombre": "JavaScript para Demostración",
+      "intensidadHoraria": 60
+    },
+    {
+      "id": "curso-demo-2",
+      "programaId": "programa-demo-1",
+      "nombre": "Bases de Datos de Ejemplo",
+      "intensidadHoraria": 80
+    },
+    {
+      "id": "curso-demo-3",
+      "programaId": "programa-demo-2",
+      "nombre": "Redes de Prueba",
+      "intensidadHoraria": 40
+    }
+  ],
+  "matriculas": [
+    {
+      "id": "matricula-demo-1",
+      "aprendizId": "aprendiz-demo-1",
+      "cursoId": "curso-demo-1",
+      "fecha": "2026-01-15",
+      "observacion": "Registro de demostración"
+    }
+  ],
+  "calificaciones": [
+    {
+      "id": "nota-demo-1",
+      "aprendizId": "aprendiz-demo-1",
+      "cursoId": "curso-demo-1",
+      "nota": 4.5,
+      "observacion": "Excelente desempeño de ejemplo."
+    },
+    {
+      "id": "nota-demo-2",
+      "aprendizId": "aprendiz-demo-2",
+      "cursoId": "curso-demo-2",
+      "nota": 2.6,
+      "observacion": "Resultado de demostración."
+    },
+    {
+      "id": "nota-demo-3",
+      "aprendizId": "aprendiz-demo-3",
+      "cursoId": "curso-demo-3",
+      "nota": 3.8,
+      "observacion": "Calificación ficticia."
+    }
+  ]
+}
